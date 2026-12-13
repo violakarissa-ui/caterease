@@ -18,7 +18,7 @@
                  lg:rounded-tr-[160px] shadow-xl"
         />
       </div>
-
+//
       <div>
         <span
           class="text-[#b17b57] text-xs font-bold
