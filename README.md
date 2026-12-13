@@ -14,3 +14,11 @@ CaterEase uses GitHub for source code management and collaboration.
 - Feature branches follow the Jira issue key.
 - Commits include Jira issue keys for development tracking.
 - Pull Requests are used to review and merge code changes.
+
+## Git Branching Workflow
+
+- Use `main` as the primary branch.
+- Create a separate branch for each Jira task.
+- Include the Jira issue key in the branch name.
+- Commit changes with the related Jira issue key.
+- Push branches to GitHub for development tracking.
