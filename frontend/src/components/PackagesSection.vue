@@ -275,3 +275,4 @@ function resetFilter() {
   </section>
 </template>
 // SC-26: Catering menu search and filter
+//
