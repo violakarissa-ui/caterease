@@ -22,3 +22,11 @@ CaterEase uses GitHub for source code management and collaboration.
 - Include the Jira issue key in the branch name.
 - Commit changes with the related Jira issue key.
 - Push branches to GitHub for development tracking.
+
+## Backend Architecture
+
+- Backend uses Node.js and Express.js.
+- REST API handles client requests.
+- Routes organize API endpoints.
+- Middleware handles authentication and authorization.
+- Database manages user and order data.
