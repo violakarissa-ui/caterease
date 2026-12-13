@@ -17,6 +17,8 @@ const menus = [
   { name: 'Contact', path: '/contact' }
 ]
 
+//
+
 const isLoggedIn = computed(() => !!user.value)
 
 const loadUser = () => {
