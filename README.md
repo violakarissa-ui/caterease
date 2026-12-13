@@ -5,3 +5,12 @@ This template should help get you started developing with Vue 3 in Vite. The tem
 Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
 
 SC-26 automation integration test.
+
+## GitHub Repository Management
+
+CaterEase uses GitHub for source code management and collaboration.
+
+- Main branch: `main`
+- Feature branches follow the Jira issue key.
+- Commits include Jira issue keys for development tracking.
+- Pull Requests are used to review and merge code changes.
