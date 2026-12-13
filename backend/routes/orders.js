@@ -12,6 +12,8 @@ const packages = {
 }
 
 // CREATE ORDER
+// Validates customer input, calculates the total price,
+// and saves the order associated with the authenticated user.
 router.post('/', authenticateToken, async (req, res) => {
   try {
     const {
