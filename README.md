@@ -30,3 +30,10 @@ CaterEase uses GitHub for source code management and collaboration.
 - Routes organize API endpoints.
 - Middleware handles authentication and authorization.
 - Database manages user and order data.
+## Deployment Setup & Release
+
+- Frontend is deployed using Vercel.
+- Backend API is deployed using Vercel.
+- Environment variables are configured for production.
+- GitHub repository is used as the deployment source.
+- Deployment is verified after each release.
